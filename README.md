@@ -1,4 +1,15 @@
-# Helena Martins — Psicologia & Escuta
+# Helena Martins | Psicologia & Escuta
+
+Aplicação full stack para apresentação profissional, agendamento de consultas e gestão da agenda, unindo experiência editorial e fluxos de atendimento.
+
+![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![GSAP](https://img.shields.io/badge/GSAP-357B26?style=flat-square&logo=gsap&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-237D36?style=flat-square&logo=playwright&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=nodedotjs&logoColor=white)
+
+## Destaques do projeto
+
+- Landing page responsiva com componentes editoriais e animações.
+- Agendamento público, área do paciente e área administrativa.
+- Gestão de disponibilidade, exceções e consultas com regras no backend.
+- Testes de ponta a ponta e documentação de segurança, configuração e publicação.
 
 Landing page editorial e área administrativa em React + Vite. O projeto usa Cormorant Garamond e Manrope, Bootstrap Icons e animações GSAP com ScrollTrigger.
 
@@ -197,3 +208,7 @@ Mantenha o projeto configurado com framework **Services**. O arquivo vercel.json
 - SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS e SMTP_FROM pertencem exclusivamente ao backend. A porta 465 ativa TLS; demais portas usam STARTTLS. Não há variável SECURE em uso.
 - TRUST_PROXY é opcional e deve listar somente IPs/sub-redes de proxies conhecidos. O limite por IP é local ao processo; em múltiplas instâncias, configure também limitação de tráfego na infraestrutura. O limite de desafios por conta já é persistido no MySQL.
 - SMTP real, banco remoto e deploy Vercel devem ser validados no ambiente de publicação. Os testes locais não comprovam entrega de mensagens, acesso a um MySQL remoto ou roteamento no domínio final.
+
+---
+
+Desenvolvido por [Pedro Joaquim](https://github.com/pedro-joaquim244).
